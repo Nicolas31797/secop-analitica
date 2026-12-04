@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acerca del proyecto y contacto · SECOP Analítica</title>
+<meta name="description" content="Quién hace SECOP Analítica, qué datos usa, su metodología, sus limitaciones y cómo contactar al autor.">
+<link rel="canonical" href="https://secop-analitica.pages.dev/acerca">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Acerca del proyecto y contacto · SECOP Analítica">
+<meta property="og:description" content="Quién hace SECOP Analítica, qué datos usa, su metodología, sus limitaciones y cómo contactar al autor.">
+<meta property="og:url" content="https://secop-analitica.pages.dev/acerca">
+<meta property="og:image" content="https://secop-analitica.pages.dev/favicon-192.png">
+<meta property="og:locale" content="es_CO">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" href="/acerca.md">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/assets/estilos.0e27ed47a6.css">
+<script src="/assets/app.d634284914.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "Acerca de SECOP Analítica", "url": "https://secop-analitica.pages.dev/acerca"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "SECOP Analítica", "url": "https://secop-analitica.pages.dev/", "inLanguage": "es-CO", "author": {"@type": "Person", "name": "Nicolás Martínez"}}</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <a class="marca" href="/"><img src="/favicon-192.png" width="24" height="24" alt=""> SECOP Analítica</a>
+  <nav aria-label="Vistas"><a href="/">Resumen</a><a href="/honorarios">Honorarios</a><a href="/datos-ia">Datos e IA</a><a href="/vencimientos">Vencimientos</a><a href="/modalidades">Modalidades</a><a href="/entidades">Entidades</a></nav>
+</header>
+<main id="contenido">
+
+<section class="hero">
+  <h1>Acerca de este proyecto</h1>
+  <p class="bajada">SECOP Analítica es un proyecto independiente de análisis de datos hecho por Nicolás Martínez,
+  analista de datos y automatización en Colombia, como parte de su portafolio profesional.</p>
+</section>
+<section class="texto">
+  <h2>Qué es</h2>
+  <p>Un pipeline que descarga todos los contratos publicados en SECOP II desde el 1 de enero de 2025
+  (conjunto de datos abiertos jbjy-vk9h de datos.gov.co, publicado por la Agencia Nacional de
+  Contratación Pública – Colombia Compra Eficiente), los carga en una base DuckDB con un modelo en
+  estrella (hechos de contratos y dimensiones de entidad, fecha, modalidad y tipo de contrato) y
+  genera este tablero. La última descarga incluye 2.031.619 contratos firmados hasta el
+  1 dic 2026.</p>
+  <h2>Qué no es</h2>
+  <p>No es un sitio oficial ni reemplaza a SECOP II. Las cifras son agregados calculados a partir de
+  los datos abiertos, con limitaciones: los perfiles y la etiqueta «datos o IA» se infieren del texto
+  del objeto del contrato, y se excluyen 6.697
+  contratos con valores atípicos (errores de digitación evidentes, como contratos de más de cinco
+  billones de pesos). Para cualquier trámite o verificación oficial, consulte directamente
+  community.secop.gov.co.</p>
+  <h2>Metodología</h2>
+  <p>El honorario mensual es el valor del contrato dividido entre su duración en meses (días entre
+  inicio y fin ÷ 30,4), y solo se calcula para contratos de prestación de servicios con personas
+  naturales de un mes o más. Las cifras de dinero se muestran en pesos colombianos corrientes. El
+  código, las consultas SQL y la metodología completa están en el repositorio del proyecto.</p>
+  <h2 id="contacto">Contacto</h2>
+  <p>Para preguntas sobre el análisis, correcciones o propuestas de trabajo con datos de contratación
+  pública, escriba a Nicolás Martínez a través de su perfil de GitHub
+  (<a href="https://github.com/Nicolas31797">github.com/Nicolas31797</a>). Si encuentra un error en una cifra, indique la página y
+  el dato: se revisa contra la fuente y se corrige en la siguiente actualización.</p>
+</section>
+
+</main>
+<footer>
+  <p>Datos abiertos de SECOP II (<a href="https://www.datos.gov.co/Gastos-Gubernamentales/SECOP-II-Contratos-Electr-nicos/jbjy-vk9h">datos.gov.co, recurso jbjy-vk9h</a>),
+  contratos firmados del 1 ene 2025 al 1 dic 2026. Proyecto independiente de análisis; no es un sitio oficial
+  de Colombia Compra Eficiente.</p>
+  <p><a href="/acerca">Acerca y contacto</a> · <a href="/privacidad">Privacidad</a> ·
+  <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Mapa del sitio</a></p>
+</footer>
+</body>
+</html>

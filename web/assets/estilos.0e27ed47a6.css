@@ -1,0 +1,161 @@
+/* SECOP Analítica: estilos del tablero. Sin fuentes externas: system-ui carga al instante. */
+:root {
+  --tinta: #14212e;
+  --suave: #5a6878;
+  --fondo: #f6f7f9;
+  --papel: #ffffff;
+  --linea: #dde2e8;
+  --azul: #1b3a5c;
+  --azul-2: #2f6496;
+  --verde: #17735b;
+  --ambar: #c27a12;
+  --radio: 10px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--fondo); color: var(--tinta);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--azul-2); }
+a:hover { color: var(--azul); }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); margin: .2em 0 .4em; }
+h2 { font-size: 1.25rem; margin: 0 0 .8em; }
+h3 { font-size: 1.05rem; margin: 0 0 .4em; }
+
+.saltar { position: absolute; left: -9999px; }
+.saltar:focus { left: 1rem; top: 1rem; background: var(--papel); padding: .5rem 1rem; z-index: 10; }
+
+/* Barra superior */
+.barra {
+  background: var(--azul); color: #fff; padding: .4rem clamp(1rem, 4vw, 2rem);
+  display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.5rem;
+}
+.marca { color: #fff; text-decoration: none; font-weight: 700; display: flex; align-items: center;
+  gap: .5rem; min-height: 44px; }
+.barra nav { display: flex; flex-wrap: wrap; gap: 0 .2rem; margin-left: auto; }
+.barra nav a { color: #d6e2ef; text-decoration: none; padding: .6rem .6rem; min-height: 44px;
+  display: inline-flex; align-items: center; border-radius: 6px; font-size: .95rem; }
+.barra nav a:hover { color: #fff; background: rgba(255,255,255,.08); }
+.barra nav a[aria-current] { color: #fff; box-shadow: inset 0 -3px 0 var(--verde); }
+
+main { max-width: 1100px; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 2rem) 3rem; }
+main > section { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio);
+  padding: clamp(1rem, 3vw, 1.75rem); margin: 1.25rem 0; }
+main > section.hero { background: none; border: 0; padding: 1.5rem 0 .5rem; }
+.antetitulo { color: var(--verde); font-weight: 600; text-transform: uppercase; font-size: .8rem;
+  letter-spacing: .06em; margin: 0; }
+.antetitulo a { color: inherit; }
+.bajada { font-size: 1.12rem; color: #2b3a4a; max-width: 62ch; }
+.texto p { max-width: 70ch; }
+.nota-al-pie, .leyenda { color: var(--suave); font-size: .875rem; }
+
+/* Indicadores */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: .75rem; margin: 1.5rem 0 0; }
+.kpis div { background: var(--papel); border: 1px solid var(--linea); border-radius: var(--radio);
+  padding: .8rem 1rem; }
+.kpis dt { color: var(--suave); font-size: .85rem; }
+.kpis dd { margin: .15rem 0 0; font-size: 1.45rem; font-weight: 700; color: var(--azul);
+  font-variant-numeric: tabular-nums; }
+.cifra-grande { font-size: 2.6rem; font-weight: 800; color: var(--azul); margin: 0; }
+
+/* Barras horizontales */
+.barras { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.barras li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) auto;
+  align-items: center; gap: .3rem .8rem; }
+.etq { font-size: .92rem; overflow-wrap: anywhere; }
+.etq .nota { display: block; color: var(--suave); font-size: .78rem; }
+.pista { height: 14px; background: #edf0f4; border-radius: 4px; overflow: hidden; }
+.relleno { display: block; height: 100%; width: var(--p); background: var(--azul-2); border-radius: 4px;
+  transform-origin: left; }
+.val { font-variant-numeric: tabular-nums; font-weight: 600; font-size: .92rem; text-align: right;
+  white-space: nowrap; }
+@media (max-width: 560px) {
+  .barras li { grid-template-columns: minmax(0, 1fr) auto; }
+  .barras .pista { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Columnas (series mensuales) */
+.columnas { margin: 1rem 0 .5rem; overflow-x: auto; overflow-y: hidden; }
+.columnas ul { list-style: none; margin: 0; padding: 0 0 2.2rem; display: flex; align-items: flex-end;
+  gap: 3px; height: 220px; min-width: 520px; padding-left: .6rem; }
+.columnas .x { right: auto; }
+.columnas li { flex: 1; height: 100%; position: relative; display: flex; align-items: flex-end; }
+.columnas .col { display: block; width: 100%; height: var(--p); min-height: 1px; background: var(--azul-2);
+  border-radius: 3px 3px 0 0; transform-origin: bottom; }
+.columnas li.hl .col { background: var(--ambar); }
+.columnas .x { position: absolute; top: calc(100% + .3rem); left: 50%; font-size: .75rem; color: var(--suave);
+  transform: translateX(-100%) rotate(-55deg); transform-origin: top right; white-space: nowrap; }
+.muestra { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px;
+  background: var(--azul-2); }
+.muestra.hl { background: var(--ambar); }
+
+/* Tablas */
+.tabla { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--linea); vertical-align: top; }
+th { color: var(--suave); font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.objeto { min-width: 16rem; color: #34424f; }
+
+/* Calendario de vencimientos */
+.calendario { table-layout: fixed; min-width: 300px; }
+.calendario th { text-align: center; }
+.calendario td { height: 3.2rem; padding: .25rem; border: 2px solid var(--papel); border-radius: 6px;
+  background: #eef1f5; text-align: left; }
+.calendario td.fuera { background: none; }
+.calendario .dia { display: block; font-size: .75rem; color: #2b3a4a; }
+.calendario .cuantos { display: block; font-weight: 700; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.calendario .n1 { background: #dbe7f2; }
+.calendario .n2 { background: #a9c6e2; }
+.calendario .n3 { background: #36628d; color: #fff; }
+.calendario .n4, .calendario .n5 { background: var(--azul); color: #fff; }
+.calendario .n3 .dia, .calendario .n4 .dia, .calendario .n5 .dia { color: #fff; }
+
+/* Tarjetas de la portada */
+.tarjetas { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+.tarjetas a { display: block; height: 100%; padding: 1rem 1.1rem; border: 1px solid var(--linea);
+  border-radius: var(--radio); text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+.tarjetas a:hover { border-color: var(--azul-2); transform: translateY(-2px); }
+.tarjetas h3 { color: var(--azul-2); }
+.tarjetas p { margin: 0; color: #3a4856; font-size: .93rem; }
+
+.dos { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
+
+/* Buscador de entidades */
+.buscador { display: block; font-weight: 600; margin-top: 1rem; }
+.buscador input { display: block; width: 100%; max-width: 32rem; margin-top: .4rem; padding: .7rem .9rem;
+  font: inherit; border: 1px solid #b9c3ce; border-radius: 8px; min-height: 44px; }
+.lista-entidades { list-style: none; margin: 0; padding: 0; columns: 2 22rem; column-gap: 2rem; }
+.lista-entidades li { break-inside: avoid; padding: .45rem 0; border-bottom: 1px solid var(--linea); }
+.lista-entidades a { font-weight: 600; text-decoration: none; display: inline-block; min-height: 24px; }
+.lista-entidades .nota { display: block; color: var(--suave); font-size: .8rem; }
+.lista-entidades li[hidden] { display: none; }
+
+footer { max-width: 1100px; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 3rem; color: var(--suave);
+  font-size: .85rem; border-top: 1px solid var(--linea); }
+footer a { display: inline-block; padding: .35rem 0; }
+
+/* Solo para lectores de pantalla y agentes: no estorba a la vista pero está en el HTML. */
+.solo-agentes { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* Animación de aparición: solo si el script del <head> marcó html.js. Sin JS todo se ve. */
+.js [data-revelar] { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.js [data-revelar].revelado { opacity: 1; transform: none; }
+.js [data-revelar] .relleno { transform: scaleX(0); transition: transform .9s cubic-bezier(.2,.7,.2,1) .15s; }
+.js [data-revelar].revelado .relleno { transform: none; }
+.js [data-revelar] .col { transform: scaleY(0); transition: transform .8s cubic-bezier(.2,.7,.2,1) .1s; }
+.js [data-revelar].revelado .col { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-revelar], .js [data-revelar] .relleno, .js [data-revelar] .col { opacity: 1; transform: none; transition: none; }
+}
+@media print {
+  .js [data-revelar], .js [data-revelar] .relleno, .js [data-revelar] .col { opacity: 1 !important; transform: none !important; }
+  .barra nav, .buscador { display: none; }
+  main > section { break-inside: avoid; border: 0; }
+}

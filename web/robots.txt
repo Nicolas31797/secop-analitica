@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://secop-analitica.pages.dev/sitemap.xml

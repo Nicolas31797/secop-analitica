@@ -1,0 +1,10 @@
+{
+  "name": "secop-analitica",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": ".venv/Scripts/python scripts/exportar.py",
+    "dev": "wrangler pages dev web",
+    "verificar": "node scripts/verificar.mjs"
+  }
+}

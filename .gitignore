@@ -1,0 +1,5 @@
+.venv/
+datos/
+graphify-out/
+__pycache__/
+.wrangler/

@@ -1,0 +1,83 @@
+# ESCUELA TECNOLÓGICA INSTITUTO TÉCNICO CENTRAL: contratación pública
+
+> ESCUELA TECNOLÓGICA INSTITUTO TÉCNICO CENTRAL: 707 contratos en SECOP II desde 2025 por 46,9 mil millones, 82,7 % por contratación directa, 8 de datos o IA.
+
+Ubicación y sector: Distrito Capital de Bogotá, Nacional, Educación Nacional. NIT: 860523694.
+
+- Contratos: 707
+- Valor: 46,9 mil millones COP
+- Contratistas distintos: 445
+- Contratación directa: 82,7 %
+- Con personas naturales: 75,4 %
+- Valor en los 10 mayores contratistas: 37,6 %
+- Contratos que vencen en 90 días: 259
+
+## Por mes
+
+| Mes | Contratos |
+|---|---|
+| 2025-01 | 123 |
+| 2025-02 | 50 |
+| 2025-03 | 18 |
+| 2025-04 | 20 |
+| 2025-05 | 15 |
+| 2025-06 | 17 |
+| 2025-07 | 44 |
+| 2025-08 | 22 |
+| 2025-09 | 15 |
+| 2025-10 | 15 |
+| 2025-11 | 18 |
+| 2025-12 | 18 |
+| 2026-01 | 235 |
+| 2026-02 | 2 |
+| 2026-03 | 3 |
+| 2026-04 | 2 |
+| 2026-05 | 3 |
+| 2026-06 | 7 |
+| 2026-07 | 8 |
+| 2026-08 | 10 |
+| 2026-09 | 29 |
+| 2026-10 | 15 |
+| 2026-11 | 18 |
+| 2026-12 | 0 |
+
+## Modalidades
+
+| Modalidad | Contratos |
+|---|---|
+| Contratación directa | 585 |
+| Mínima cuantía | 58 |
+| Selección Abreviada de Menor Cuantía | 31 |
+| Selección abreviada subasta inversa | 15 |
+| Contratación Directa (con ofertas) | 10 |
+| Contratación régimen especial | 5 |
+
+## Honorarios por perfil
+
+| Perfil | Contratos | Mediana mensual (M COP) |
+|---|---|---|
+| Técnico / tecnólogo | 232 | 3,84 |
+| Docente / instructor | 148 | 2,87 |
+| Otro | 58 | 4,85 |
+| Economista / financiero | 27 | 4,84 |
+| Auxiliar / apoyo a la gestión | 19 | 2,71 |
+| Abogado | 13 | 5,44 |
+| Psicólogo | 8 | 3,84 |
+| Médico / salud | 6 | 2,86 |
+| Analista / científico de datos | 4 | 2,59 |
+
+## Contratos de datos e IA
+
+| Firma | Objeto | Valor |
+|---|---|---|
+| 2026-01-24 | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA ACOMPAÑAR LA ELABORACIÓN DEL DOCUMENTO MAESTRO DE LOS PROGRAMAS DE PREGRADO Y POSGRADO Y DOCUMENTOS ANEXOS REQUERIDOS PARA LA SOLICITUD DE REGISTRO CALIFICAD | 53,7 M |
+| 2026-01-19 | PRESTACIÓN DE SERVICIOS PROFESIONALES COMO INSTRUCTOR; PARA LA ENSEÑANAZA DE LAS ASIGNATURAS DE PRECOMPUTACIÓN FÍSICA II EN GRADO SÉPTIMO E INTELIGENCIA ARTIFICIAL EN GRADO DÉCIMO DEL ÁREA DE SISTEMAS | 42,6 M |
+| 2026-01-19 | PRESTACIÓN DE SERVICIOS PROFESIONALES COMO APOYO A LA GESTIÓN  PARA EL AREA DE TALLERES Y LABORATORIOS CON EL FIN DE  DESARROLLAR ACTIVIDADES COMO LABORATORISTA-INSTRUCTOR EN EL TALLER  DE INTELIGENCI | 28,7 M |
+| 2025-12-02 | PRESTACIÓN DE SERVICIOS DE IMPRESIÓN 3D PARA LA REALIZACIÓN DEL PROYECTO DE INVESTIGACIÓN: APLICACIÓN DE ALGORITMOS DE MACHINE LEARNING E INTELIGENCIA ARTIFICIAL EN LA PREDICCIÓN DE PROPIEDADES MECÁNI | 1,7 M |
+| 2025-07-28 | PRESTACIÓN DE SERVICIOS COMO APOYO A LA GESTIÓN PARA EL AREA DE TALLERES Y LABORATORIOS CON EL FIN DE DESARROLLAR ACTIVIDADES COMO LABORATORISTA-INSTRUCTOR EN EL TALLER DE INTELIGENCIA ARTIFICAIAL Y C | 11,0 M |
+| 2025-06-05 | PRESTACIÓN DE SERVICIOS PROFESIONALES PARA APOYAR LAS ACTIVIDADES DEL GITEPS COMO INSTRUCTOR DESARROLLANDO EL CURSO DE POWER BI (40 HORAS) EN EL MARCO DEL PLAN INSTITUCIONAL DE CAPACITACIÓN DE LA ETIT | 1,6 M |
+| 2025-02-06 | PRESTACIÓN DE SERVICIOS COMO APOYO A LA GESTIÓN PARA DESARROLLAR ACTIVIDADES COMO LABORATORISTA-INSTRUCTOR EN EL TALLER DE INTELIGENCIA ARTIFICIAL Y CIENCIA DE DATOS EN LA UP KENNEDY EN EL TINTAL DEL  | 11,9 M |
+| 2025-02-05 | PRESTACIÓN DE SERVICIOS COMO APOYO A LA GESTIÓN PARA DESARROLLAR ACTIVIDADES COMO LABORATORISTA-INSTRUCTOR EN EL TALLER DE INTELI-GENCIA ARTIFICIAL Y CIENCIA DE DATOS EN LA UP KENNEDY EN EL TINTAL DEL | 15,6 M |
+
+---
+Fuente: SECOP II, datos.gov.co (jbjy-vk9h). Corte: 2026-12-01. Sitio: https://secop-analitica.pages.dev/

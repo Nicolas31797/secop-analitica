@@ -1,0 +1,79 @@
+# REGIÓN ADMINISTRATIVA Y DE PLANIFICACIÓN RAP - EJE CAFETERO: contratación pública
+
+> REGIÓN ADMINISTRATIVA Y DE PLANIFICACIÓN RAP - EJE CAFETERO: 291 contratos en SECOP II desde 2025 por 9,5 mil millones, 90,7 % por contratación directa, 8 de datos o IA.
+
+Ubicación y sector: Quindío, Territorial, Planeación. NIT: 9012516946.
+
+- Contratos: 291
+- Valor: 9,5 mil millones COP
+- Contratistas distintos: 173
+- Contratación directa: 90,7 %
+- Con personas naturales: 84,9 %
+- Valor en los 10 mayores contratistas: 35,5 %
+- Contratos que vencen en 90 días: 90
+
+## Por mes
+
+| Mes | Contratos |
+|---|---|
+| 2025-01 | 11 |
+| 2025-02 | 19 |
+| 2025-03 | 14 |
+| 2025-04 | 19 |
+| 2025-05 | 3 |
+| 2025-06 | 5 |
+| 2025-07 | 5 |
+| 2025-08 | 3 |
+| 2025-09 | 5 |
+| 2025-10 | 12 |
+| 2025-11 | 7 |
+| 2025-12 | 6 |
+| 2026-01 | 64 |
+| 2026-02 | 1 |
+| 2026-03 | 2 |
+| 2026-04 | 1 |
+| 2026-05 | 2 |
+| 2026-06 | 6 |
+| 2026-07 | 28 |
+| 2026-08 | 7 |
+| 2026-09 | 21 |
+| 2026-10 | 32 |
+| 2026-11 | 17 |
+| 2026-12 | 1 |
+
+## Modalidades
+
+| Modalidad | Contratos |
+|---|---|
+| Contratación directa | 264 |
+| Contratación régimen especial | 11 |
+| Mínima cuantía | 8 |
+| Contratación régimen especial (con ofertas) | 3 |
+| Selección Abreviada de Menor Cuantía | 3 |
+| Concurso de méritos abierto | 2 |
+
+## Honorarios por perfil
+
+| Perfil | Contratos | Mediana mensual (M COP) |
+|---|---|---|
+| Otro | 116 | 4,66 |
+| Técnico / tecnólogo | 60 | 4,66 |
+| Auxiliar / apoyo a la gestión | 18 | 3,60 |
+| Abogado | 16 | 4,80 |
+| Economista / financiero | 11 | 4,90 |
+| Contador | 8 | 4,07 |
+
+## Contratos de datos e IA
+
+| Firma | Objeto | Valor |
+|---|---|---|
+| 2026-11-04 | PRESTAR SERVICIOS PROFESIONALES PARA  APOYAR LA IDENTIFICACIÓN; RECUPERACIÓN;  CLASIFICACIÓN Y ORGANIZACIÓN DE LA INFORMACIÓN DOCUMENTAL RESULTANTE DEL  CUMPLIMIENTO DE LAS METAS DE LOS  PROYECTOS DE  | 6,9 M |
+| 2026-07-29 | PRESTAR SERVICIOS PROFESIONALES PARA BRINDAR APOYO PARA ACOMPAÑAR EL DESARROLLO Y ACTUALIZACIÓN TÉCNICA DEL SISTEMA REGIONAL DE INFORMACIÓN DE LA RAP EJE CAFETERO 2.0; ASISTIENDO EN LA IMPLEMENTACIÓN  | 20,7 M |
+| 2026-07-10 | PRESTACION DE SERVICIOS PROFESIONALES PARA  BRINDAR APOYO TECNOLÓGICO PARA LA ACTUALIZACIÓN E IMPLEMENTACIÓN DEL TABLERO DE CONTROL (DASHBOARD) DE LA RAP EJE CAFETERO; DESTINADO AL MONITOREO Y SEGUIMI | 11,5 M |
+| 2025-10-20 | PRESTAR SERVICIOS PROFESIONALES PARA  BRINDAR SOPORTE TÉCNICO; ACTUALIZACIÓN Y OPTIMIZACIÓN DEL SISTEMA DE SEGUIMIENTO TABLERO DE CONTROL; CON EL PROPÓSITO DE GARANTIZAR UN MONITOREO EFICAZ DEL CUMPLI | 9,2 M |
+| 2025-06-09 | PRESTACION DE SERVICIOS PROFESIONALES PARA EL APOYO TÉCNICO ESPECIALIZADO A LA SUBGERENCIA DE PLANEACIÓN ESTRATÉGICA Y PROSPECTIVA DE LA RAP EJE CAFETERO; ORIENTADOS A LA GESTIÓN; ANÁLISIS; SEGUIMIENT | 38,8 M |
+| 2025-04-03 | CONTRATO DE PRESTACIÓN DE SERVICIOS PROFESIONALES PARA APOYAR LA ESTRUCTURACIÓN DEL DOCUMENTO TÉCNICO DE SOPORTE DEL PLAN REGIONAL DE SEGURIDAD HÍDRICA A PARTIR DE LA ANALÍTICA DE DATOS; EL DESARROLLO | 32,2 M |
+| 2025-03-07 | CONTRATO DE PRESTACION DE SERVICIOS PROFESIONALES PARA APOYAR EL MANTENIMIENTO TECNICO; ACTUALIZACION Y OPTIMIZACION DEL SISTEMA DE SEGUIMIENTO TABLERO DE CONTROL; CON EL FIN DE GARANTIZAR EL MONITORE | 23,0 M |
+
+---
+Fuente: SECOP II, datos.gov.co (jbjy-vk9h). Corte: 2026-12-01. Sitio: https://secop-analitica.pages.dev/
